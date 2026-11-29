@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:07:07.186Z",
+ "updated": "2026-11-29T02:00:15.071Z",
  "events": [
   {
    "who": "Otis",
@@ -47,6 +47,14 @@
    "location": "Söderstadion",
    "start": "2026-12-03T17:00:00.000Z",
    "end": "2026-12-03T18:15:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "Melker",
+   "title": "Match: Stocksund - Hammarby IF Fotbollförening",
+   "location": "Stockhagens IP plan 3",
+   "start": "2026-12-05T10:00:00.000Z",
+   "end": "2026-12-05T11:00:00.000Z",
    "allDay": false
   }
  ]
