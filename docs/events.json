@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:33:11.223Z",
+ "updated": "2026-11-30T08:58:38.997Z",
  "events": [
   {
    "who": "",
@@ -39,6 +39,14 @@
    "location": "Drakenbergskliniken",
    "start": "2026-12-03T10:30:00.000Z",
    "end": "2026-12-03T11:30:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "",
+   "title": "BOOTY&ABS. - SLUSSEN",
+   "location": "SLUSSEN",
+   "start": "2026-12-03T17:30:00.000Z",
+   "end": "2026-12-03T18:20:00.000Z",
    "allDay": false
   },
   {
