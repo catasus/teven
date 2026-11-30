@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:25:33.478Z",
+ "updated": "2026-11-30T00:33:17.945Z",
  "events": [
   {
    "who": "Otis",
@@ -36,6 +36,22 @@
    "start": "2026-12-10T07:10:00.000Z",
    "end": "2026-12-10T07:50:00.000Z",
    "allDay": false
+  },
+  {
+   "who": "Otis",
+   "title": "Luciafirande i Högslidkyrkan",
+   "location": "",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "allDay": true
+  },
+  {
+   "who": "Melker",
+   "title": "Luciafirande i Högslidkyrkan",
+   "location": "",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "allDay": true
   }
  ]
 }
