@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:57:08.275Z",
+ "updated": "2026-12-01T10:19:58.265Z",
  "events": [
   {
    "who": "",
@@ -8,14 +8,6 @@
    "start": "2026-12-01",
    "end": "2026-12-03",
    "allDay": true
-  },
-  {
-   "who": "",
-   "title": "Hectors flyg åker",
-   "location": "",
-   "start": "2026-12-01T05:00:00.000Z",
-   "end": "2026-12-01T05:10:00.000Z",
-   "allDay": false
   },
   {
    "who": "",

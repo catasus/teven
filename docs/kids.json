@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:57:12.950Z",
+ "updated": "2026-12-01T10:20:03.722Z",
  "events": [
   {
    "who": "Melker",
@@ -63,6 +63,14 @@
    "location": "Tellusborgshallen 1",
    "start": "2026-12-06T14:45:00.000Z",
    "end": "2026-12-06T15:45:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "Otis",
+   "title": "Träning - Högalids IF P13 IB",
+   "location": "Liljeholmshallen 1 (Hall 1)",
+   "start": "2026-12-07T17:00:00.000Z",
+   "end": "2026-12-07T18:00:00.000Z",
    "allDay": false
   }
  ]
