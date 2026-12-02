@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:19:58.265Z",
+ "updated": "2026-12-02T08:07:33.303Z",
  "events": [
   {
    "who": "",
@@ -23,6 +23,14 @@
    "location": "Drakenbergskliniken",
    "start": "2026-12-03T10:30:00.000Z",
    "end": "2026-12-03T11:30:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "",
+   "title": "HITWOD. - SLUSSEN",
+   "location": "SLUSSEN",
+   "start": "2026-12-03T16:30:00.000Z",
+   "end": "2026-12-03T17:15:00.000Z",
    "allDay": false
   },
   {
@@ -72,6 +80,14 @@
    "start": "2026-12-05T16:00:00.000Z",
    "end": "2026-12-05T18:30:00.000Z",
    "allDay": false
+  },
+  {
+   "who": "",
+   "title": "Melker skridskor",
+   "location": "",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "allDay": true
   },
   {
    "who": "",
@@ -135,6 +151,22 @@
    "location": "",
    "start": "2026-12-13T13:00:00.000Z",
    "end": "2026-12-13T17:15:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "",
+   "title": "Julavslutning P16-22",
+   "location": "",
+   "start": "2026-12-15T17:00:00.000Z",
+   "end": "2026-12-15T19:00:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "",
+   "title": "Hector badmin",
+   "location": "",
+   "start": "2026-12-15T19:00:00.000Z",
+   "end": "2026-12-15T20:45:00.000Z",
    "allDay": false
   }
  ]
