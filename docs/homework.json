@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:07:41.233Z",
+ "updated": "2026-12-03T10:10:31.862Z",
  "events": [
   {
    "who": "Otis",
@@ -50,6 +50,7 @@
    "who": "Otis",
    "title": "Luciafirande i Högslidkyrkan",
    "location": "",
+   "description": "Alla nior samlas kl 8.00 i kyrkan. Föreställningar för föräldrar åk 9  ( anmälan krävs ) och mellanstadiet kl.9.00 och för låg- och högstadiet kl 12.00.",
    "start": "2026-12-14",
    "end": "2026-12-15",
    "allDay": true
@@ -58,6 +59,7 @@
    "who": "Melker",
    "title": "Luciafirande i Högslidkyrkan",
    "location": "",
+   "description": "Alla nior samlas kl 8.00 i kyrkan. Föreställningar för föräldrar åk 9  ( anmälan krävs ) och mellanstadiet kl.9.00 och för låg- och högstadiet kl 12.00.",
    "start": "2026-12-14",
    "end": "2026-12-15",
    "allDay": true
