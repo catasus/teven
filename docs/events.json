@@ -1,38 +1,6 @@
 {
- "updated": "2026-12-03T10:10:24.397Z",
+ "updated": "2026-12-04T07:07:51.605Z",
  "events": [
-  {
-   "who": "",
-   "title": "Tandläkare – Sandra Radecki Bäck",
-   "location": "Drakenbergskliniken",
-   "start": "2026-12-03T10:30:00.000Z",
-   "end": "2026-12-03T11:30:00.000Z",
-   "allDay": false
-  },
-  {
-   "who": "",
-   "title": "HITWOD. - SLUSSEN",
-   "location": "SLUSSEN",
-   "start": "2026-12-03T16:30:00.000Z",
-   "end": "2026-12-03T17:15:00.000Z",
-   "allDay": false
-  },
-  {
-   "who": "",
-   "title": "Melles träning",
-   "location": "",
-   "start": "2026-12-03T17:00:00.000Z",
-   "end": "2026-12-03T18:20:00.000Z",
-   "allDay": false
-  },
-  {
-   "who": "",
-   "title": "Hector med på Melles träning",
-   "location": "",
-   "start": "2026-12-03T17:00:00.000Z",
-   "end": "2026-12-03T18:15:00.000Z",
-   "allDay": false
-  },
   {
    "who": "",
    "title": "Hämta paket!",
@@ -55,6 +23,14 @@
    "location": "",
    "start": "2026-12-05T06:45:00.000Z",
    "end": "2026-12-05T07:30:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "",
+   "title": "Melker match: Stocksund – Hammarby P2016-22",
+   "location": "Stockhagens IP plan 3",
+   "start": "2026-12-05T09:30:00.000Z",
+   "end": "2026-12-05T11:00:00.000Z",
    "allDay": false
   },
   {
@@ -168,6 +144,22 @@
    "start": "2026-12-16T15:00:00.000Z",
    "end": "2026-12-16T21:00:00.000Z",
    "allDay": false
+  },
+  {
+   "who": "",
+   "title": "Hector med på Melles träning Söderstadion",
+   "location": "",
+   "start": "2026-12-17T17:00:00.000Z",
+   "end": "2026-12-17T18:15:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "",
+   "title": "Sista dag innan jullov",
+   "location": "",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "allDay": true
   }
  ]
 }
