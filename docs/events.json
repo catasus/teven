@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-04T22:50:14.014Z",
+ "updated": "2026-12-05T03:55:45.043Z",
  "events": [
-  {
-   "who": "",
-   "title": "Hämta paket!",
-   "location": "",
-   "start": "2026-12-04",
-   "end": "2026-12-05",
-   "allDay": true
-  },
   {
    "who": "",
    "title": "Farfar Bino har bilen",
@@ -159,6 +151,22 @@
    "location": "",
    "start": "2026-12-18",
    "end": "2026-12-19",
+   "allDay": true
+  },
+  {
+   "who": "",
+   "title": "HelloClean kommer och städar",
+   "location": "",
+   "start": "2026-12-18T07:45:00.000Z",
+   "end": "2026-12-18T10:30:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "",
+   "title": "Smådalarö Gård",
+   "location": "Smådalarö Gård",
+   "start": "2026-12-19",
+   "end": "2026-12-21",
    "allDay": true
   }
  ]
