@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:16:13.847Z",
+ "updated": "2026-12-06T18:47:46.379Z",
  "events": [
   {
    "who": "",
@@ -19,6 +19,14 @@
   },
   {
    "who": "",
+   "title": "RUNBOX45. - RUNBOX",
+   "location": "RUNBOX",
+   "start": "2026-12-08T10:30:00.000Z",
+   "end": "2026-12-08T11:15:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "",
    "title": "Hector med på Melles träning Gubbängen ",
    "location": "",
    "start": "2026-12-08T17:00:00.000Z",
@@ -31,6 +39,14 @@
    "location": "",
    "start": "2026-12-08T19:00:00.000Z",
    "end": "2026-12-08T20:45:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "",
+   "title": "HITWOD. - SLUSSEN",
+   "location": "SLUSSEN",
+   "start": "2026-12-10T10:30:00.000Z",
+   "end": "2026-12-10T11:15:00.000Z",
    "allDay": false
   },
   {
@@ -95,6 +111,14 @@
    "location": "",
    "start": "2026-12-15T19:00:00.000Z",
    "end": "2026-12-15T20:45:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "",
+   "title": "Sista dagen att boka av klippning påmDom",
+   "location": "",
+   "start": "2026-12-16T09:45:00.000Z",
+   "end": "2026-12-16T10:15:00.000Z",
    "allDay": false
   },
   {
