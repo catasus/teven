@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:56:35.012Z",
+ "updated": "2026-12-08T19:55:17.808Z",
  "events": [
   {
    "who": "",
@@ -8,22 +8,6 @@
    "start": "2026-12-07",
    "end": "2026-12-09",
    "allDay": true
-  },
-  {
-   "who": "",
-   "title": "RUNBOX45. - RUNBOX",
-   "location": "RUNBOX",
-   "start": "2026-12-08T10:30:00.000Z",
-   "end": "2026-12-08T11:15:00.000Z",
-   "allDay": false
-  },
-  {
-   "who": "",
-   "title": "Hector med på Melles träning Gubbängen ",
-   "location": "",
-   "start": "2026-12-08T17:00:00.000Z",
-   "end": "2026-12-08T18:00:00.000Z",
-   "allDay": false
   },
   {
    "who": "",
@@ -80,6 +64,14 @@
    "start": "2026-12-13",
    "end": "2026-12-14",
    "allDay": true
+  },
+  {
+   "who": "",
+   "title": "Melker match: Brommapojkarna 16-11 – Hammarby P2016-22",
+   "location": "Ultimate football Upplands Väsby",
+   "start": "2026-12-13T07:30:00.000Z",
+   "end": "2026-12-13T09:00:00.000Z",
+   "allDay": false
   },
   {
    "who": "",
