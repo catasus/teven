@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-08T19:55:17.808Z",
+ "updated": "2026-12-09T04:24:42.026Z",
  "events": [
-  {
-   "who": "",
-   "title": "Melker skridskor",
-   "location": "",
-   "start": "2026-12-07",
-   "end": "2026-12-09",
-   "allDay": true
-  },
-  {
-   "who": "",
-   "title": "Hector badmin",
-   "location": "",
-   "start": "2026-12-08T19:00:00.000Z",
-   "end": "2026-12-08T20:45:00.000Z",
-   "allDay": false
-  },
   {
    "who": "",
    "title": "HITWOD. - SLUSSEN",
@@ -45,8 +29,8 @@
    "who": "",
    "title": "Glögg hos Nicklas Torkkel och Maggan",
    "location": "",
-   "start": "2026-12-12T12:00:00.000Z",
-   "end": "2026-12-12T13:45:00.000Z",
+   "start": "2026-12-12T15:30:00.000Z",
+   "end": "2026-12-12T17:15:00.000Z",
    "allDay": false
   },
   {
@@ -152,6 +136,22 @@
    "start": "2026-12-19",
    "end": "2026-12-21",
    "allDay": true
+  },
+  {
+   "who": "",
+   "title": "Otis jobbar på ICA Hornstull (innebandyn)",
+   "location": "ICA Hornstull",
+   "start": "2026-12-22T09:00:00.000Z",
+   "end": "2026-12-22T15:00:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "",
+   "title": "Hector badmin",
+   "location": "",
+   "start": "2026-12-22T19:00:00.000Z",
+   "end": "2026-12-22T20:45:00.000Z",
+   "allDay": false
   }
  ]
 }

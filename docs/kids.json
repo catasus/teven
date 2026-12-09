@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:55:23.841Z",
+ "updated": "2026-12-09T04:24:47.610Z",
  "events": [
   {
    "who": "Melker",
@@ -47,6 +47,14 @@
    "location": "Liljeholmshallen 1 (Hall 1)",
    "start": "2026-12-14T17:00:00.000Z",
    "end": "2026-12-14T18:00:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "Melker",
+   "title": "Julavslutning  - Hammarby IF FF P2016-22",
+   "location": "Björngårdsgatan 9a, 2 tr",
+   "start": "2026-12-15T17:00:00.000Z",
+   "end": "2026-12-15T19:00:00.000Z",
    "allDay": false
   }
  ]
