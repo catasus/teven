@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-09T18:08:25.432Z",
+ "updated": "2026-12-10T07:34:24.275Z",
  "events": [
-  {
-   "who": "Melker",
-   "title": "Träning - Hammarby IF FF P2016-22",
-   "location": "Bäckahagen Skola",
-   "start": "2026-12-09T17:30:00.000Z",
-   "end": "2026-12-09T18:30:00.000Z",
-   "allDay": false
-  },
-  {
-   "who": "Otis",
-   "title": "Träning - Högalids IF P13 IB",
-   "location": "Tellusborgshallen (Hall 2)",
-   "start": "2026-12-09T18:30:00.000Z",
-   "end": "2026-12-09T20:00:00.000Z",
-   "allDay": false
-  },
   {
    "who": "Melker",
    "title": "Träning - Hammarby IF FF P2016-22",
@@ -55,6 +39,22 @@
    "location": "Björngårdsgatan 9a, 2 tr",
    "start": "2026-12-15T17:00:00.000Z",
    "end": "2026-12-15T19:00:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "Melker",
+   "title": "Träning - Hammarby IF FF P2016-22",
+   "location": "Bäckahagen Skola",
+   "start": "2026-12-16T17:30:00.000Z",
+   "end": "2026-12-16T18:30:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "Otis",
+   "title": "Träning - Högalids IF P13 IB",
+   "location": "Tellusborgshallen (Hall 2)",
+   "start": "2026-12-16T18:30:00.000Z",
+   "end": "2026-12-16T20:00:00.000Z",
    "allDay": false
   }
  ]
