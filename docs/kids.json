@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-10T07:34:24.275Z",
+ "updated": "2026-12-11T00:38:28.798Z",
  "events": [
-  {
-   "who": "Melker",
-   "title": "Träning - Hammarby IF FF P2016-22",
-   "location": "Södra Latins Gymnasium - Gymnastiksal övre",
-   "start": "2026-12-10T17:30:00.000Z",
-   "end": "2026-12-10T19:00:00.000Z",
-   "allDay": false
-  },
   {
    "who": "Melker",
    "title": "Match: Brommapojkarna 16-11 - Hammarby IF Fotbollförening",
@@ -55,6 +47,14 @@
    "location": "Tellusborgshallen (Hall 2)",
    "start": "2026-12-16T18:30:00.000Z",
    "end": "2026-12-16T20:00:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "Melker",
+   "title": "Träning Utomhus - Hammarby IF FF P2016-22",
+   "location": "Söderstadion",
+   "start": "2026-12-17T17:00:00.000Z",
+   "end": "2026-12-17T18:15:00.000Z",
    "allDay": false
   }
  ]

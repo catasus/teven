@@ -1,41 +1,32 @@
 {
- "updated": "2026-12-10T07:34:25.825Z",
+ "updated": "2026-12-11T00:38:30.630Z",
  "events": [
   {
    "who": "Otis",
-   "title": "Muntligt prov i spanska åk 7",
+   "title": "Luciafirande i Högslidkyrkan",
    "location": "",
-   "description": "Redovisa muntlig dialog 2 och 2 på de givna teman vi har jobbat med. Instruktion muntlig uppgift i spanska Välj ett eller två av de olika ämnena. Du ska ställa minst 3 frågor Håll samtalet igång med att välja reaktioner från fraserna i banken \"Banco de conversación\" Skriv stödord - INTE hela meningar Du ska INTE öva in en färdig dialog, utan samtalet ska vara fritt och beror på vad kompisen frågar eller hur hen reagerar. Öva med en kompis många gånger På torsdag kommer du att paras ihop med en annan kompis.",
-   "start": "2026-12-10T07:10:00.000Z",
-   "end": "2026-12-10T08:00:00.000Z",
-   "allDay": false
+   "description": "Alla nior samlas kl 8.00 i kyrkan. Föreställningar för föräldrar åk 9  ( anmälan krävs ) och mellanstadiet kl.9.00 och för låg- och högstadiet kl 12.00.",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "allDay": true
   },
   {
    "who": "Melker",
-   "title": "4B: NO(FY) Prov på Kapitel 3. Värme, kyla och väder",
+   "title": "Luciafirande i Högslidkyrkan",
    "location": "",
-   "description": "Vänligen se bifogat instuderingsstöd. Tips när du studerar:  Läs sidorna i Grundboken samt Aktivitetsboken (svaren) s.24-25.  Träna på att förklara med egna ord.  Titta på bilder och modeller i Grundboken. Lycka till! Bonita",
-   "start": "2026-12-10T07:10:00.000Z",
-   "end": "2026-12-10T07:50:00.000Z",
-   "allDay": false
+   "description": "Alla nior samlas kl 8.00 i kyrkan. Föreställningar för föräldrar åk 9  ( anmälan krävs ) och mellanstadiet kl.9.00 och för låg- och högstadiet kl 12.00.",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "allDay": true
   },
   {
    "who": "Otis",
-   "title": "Luciafirande i Högslidkyrkan",
+   "title": "Skridskor",
    "location": "",
-   "description": "Alla nior samlas kl 8.00 i kyrkan. Föreställningar för föräldrar åk 9  ( anmälan krävs ) och mellanstadiet kl.9.00 och för låg- och högstadiet kl 12.00.",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "allDay": true
-  },
-  {
-   "who": "Melker",
-   "title": "Luciafirande i Högslidkyrkan",
-   "location": "",
-   "description": "Alla nior samlas kl 8.00 i kyrkan. Föreställningar för föräldrar åk 9  ( anmälan krävs ) och mellanstadiet kl.9.00 och för låg- och högstadiet kl 12.00.",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "allDay": true
+   "description": "Vi åker skridskor på idrottslektionen. Ta med dig jacka, överdrag eller underställ och tjocka vantar. Har du egna skridskor och hjälm så får du gärna ta med dig det också. Vi har skridskor och hjälm att låna ut om ni inte har hemma. Hälsning Matilda",
+   "start": "2026-12-15T08:05:00.000Z",
+   "end": "2026-12-15T08:55:00.000Z",
+   "allDay": false
   }
  ]
 }
