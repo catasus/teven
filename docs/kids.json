@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-13T10:08:00.578Z",
+ "updated": "2026-12-14T01:50:53.749Z",
  "events": [
-  {
-   "who": "Otis",
-   "title": "Match Högalids IF - Tyresö Trollbäcken IBK",
-   "location": "Tellusborgshallen 1",
-   "start": "2026-12-13T15:15:00.000Z",
-   "end": "2026-12-13T16:15:00.000Z",
-   "allDay": false
-  },
   {
    "who": "Otis",
    "title": "Träning - Högalids IF P13 IB",
@@ -47,6 +39,22 @@
    "location": "Söderstadion",
    "start": "2026-12-17T17:00:00.000Z",
    "end": "2026-12-17T18:15:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "Melker",
+   "title": "Matchcamp  Brommapojkarna  - Hammarby IF FF P2016-22",
+   "location": "Smedhagshallen, Hässelby",
+   "start": "2026-12-20T12:00:00.000Z",
+   "end": "2026-12-20T15:20:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "Otis",
+   "title": "Match Salems IF - Högalids IF",
+   "location": "Skogsängshallen",
+   "start": "2026-12-20T12:30:00.000Z",
+   "end": "2026-12-20T13:30:00.000Z",
    "allDay": false
   }
  ]
