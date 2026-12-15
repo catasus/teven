@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-14T16:30:21.838Z",
+ "updated": "2026-12-15T13:00:00.190Z",
  "events": [
-  {
-   "who": "Otis",
-   "title": "Träning - Högalids IF P13 IB",
-   "location": "Liljeholmshallen 1 (Hall 1)",
-   "start": "2026-12-14T17:00:00.000Z",
-   "end": "2026-12-14T18:00:00.000Z",
-   "allDay": false
-  },
   {
    "who": "Melker",
    "title": "Julavslutning  - Hammarby IF FF P2016-22",
@@ -21,8 +13,8 @@
    "who": "Melker",
    "title": "Träning - Hammarby IF FF P2016-22",
    "location": "Bäckahagen Skola",
-   "start": "2026-12-16T17:30:00.000Z",
-   "end": "2026-12-16T18:30:00.000Z",
+   "start": "2026-12-16T17:00:00.000Z",
+   "end": "2026-12-16T18:45:00.000Z",
    "allDay": false
   },
   {
@@ -39,6 +31,14 @@
    "location": "Söderstadion",
    "start": "2026-12-17T17:00:00.000Z",
    "end": "2026-12-17T18:15:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "Otis",
+   "title": "Träning - Högalids IF P13 IB",
+   "location": "Liljeholmshallen 1 (Lilla hallen)",
+   "start": "2026-12-18T13:00:00.000Z",
+   "end": "2026-12-18T14:30:00.000Z",
    "allDay": false
   },
   {
