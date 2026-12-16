@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-15T12:59:55.371Z",
+ "updated": "2026-12-16T06:21:25.018Z",
  "events": [
-  {
-   "who": "",
-   "title": "Julavslutning P16-22",
-   "location": "",
-   "start": "2026-12-15T17:00:00.000Z",
-   "end": "2026-12-15T19:00:00.000Z",
-   "allDay": false
-  },
-  {
-   "who": "",
-   "title": "Hector badmin",
-   "location": "",
-   "start": "2026-12-15T19:00:00.000Z",
-   "end": "2026-12-15T20:45:00.000Z",
-   "allDay": false
-  },
   {
    "who": "",
    "title": "Sista dagen att boka av klippning påmDom",
@@ -86,7 +70,7 @@
    "title": "St-cupen – Melker fotboll",
    "location": "",
    "start": "2026-12-27",
-   "end": "2026-12-28",
+   "end": "2026-12-31",
    "allDay": true
   },
   {
@@ -96,6 +80,14 @@
    "start": "2026-12-29",
    "end": "2026-12-30",
    "allDay": true
+  },
+  {
+   "who": "",
+   "title": "Keps och Hector dejtnajt Moderna BA Grill",
+   "location": "Moderna Museet, Skeppsholmen → B/A Grill, Jakobsgatan 3",
+   "start": "2026-12-29T16:30:00.000Z",
+   "end": "2026-12-29T21:15:00.000Z",
+   "allDay": false
   }
  ]
 }
