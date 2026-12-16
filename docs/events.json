@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-16T06:21:25.018Z",
+ "updated": "2026-12-16T17:26:21.844Z",
  "events": [
-  {
-   "who": "",
-   "title": "Sista dagen att boka av klippning påmDom",
-   "location": "",
-   "start": "2026-12-16T09:45:00.000Z",
-   "end": "2026-12-16T10:15:00.000Z",
-   "allDay": false
-  },
   {
    "who": "",
    "title": "Julmiddag Ramsbury",
@@ -43,6 +35,22 @@
   },
   {
    "who": "",
+   "title": "Otis kompisar sover över",
+   "location": "",
+   "start": "2026-12-18T17:00:00.000Z",
+   "end": "2026-12-19T09:00:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "",
+   "title": "Hector padel+middag med kompisar",
+   "location": "",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "allDay": true
+  },
+  {
+   "who": "",
    "title": "Smådalarö Gård",
    "location": "Smådalarö Gård",
    "start": "2026-12-19",
@@ -72,6 +80,30 @@
    "start": "2026-12-27",
    "end": "2026-12-31",
    "allDay": true
+  },
+  {
+   "who": "",
+   "title": "Melker fotboll: ST-Cupen (Hammarby P22-2)",
+   "location": "ICA Strandhallen, Lagergrens väg 10, Tyresö",
+   "start": "2026-12-27T14:10:00.000Z",
+   "end": "2026-12-27T18:00:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "",
+   "title": "Melker fotboll: ST-Cupen (Hammarby P22-1)",
+   "location": "ICA Strandhallen, Lagergrens väg 10, Tyresö",
+   "start": "2026-12-28T11:50:00.000Z",
+   "end": "2026-12-28T15:00:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "",
+   "title": "Prel: Hector spela CS med Jocke mfl",
+   "location": "",
+   "start": "2026-12-28T19:00:00.000Z",
+   "end": "2026-12-28T23:00:00.000Z",
+   "allDay": false
   },
   {
    "who": "",
