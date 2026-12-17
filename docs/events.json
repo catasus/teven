@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:12:47.272Z",
+ "updated": "2026-12-17T16:31:23.589Z",
  "events": [
   {
    "who": "",
@@ -35,6 +35,14 @@
   },
   {
    "who": "",
+   "title": "Hector padel+middag med kompisar",
+   "location": "",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "allDay": true
+  },
+  {
+   "who": "",
    "title": "Smådalarö Gård",
    "location": "Smådalarö Gård",
    "start": "2026-12-19",
@@ -43,11 +51,19 @@
   },
   {
    "who": "",
-   "title": "Hector padel+middag med kompisar",
-   "location": "",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "allDay": true
+   "title": "Melker: Matchcamp Brommapojkarna",
+   "location": "Smedhagshallen, Hässelby",
+   "start": "2026-12-20T11:30:00.000Z",
+   "end": "2026-12-20T15:20:00.000Z",
+   "allDay": false
+  },
+  {
+   "who": "",
+   "title": "Otis: Match Salems IF – Högalids IF (P13 IB)",
+   "location": "Skogsängshallen",
+   "start": "2026-12-20T11:45:00.000Z",
+   "end": "2026-12-20T13:30:00.000Z",
+   "allDay": false
   },
   {
    "who": "",
