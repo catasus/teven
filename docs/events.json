@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:12:28.104Z",
+ "updated": "2026-12-18T20:30:05.162Z",
  "events": [
   {
    "who": "",
@@ -19,6 +19,14 @@
   },
   {
    "who": "",
+   "title": "Smådalarö Gård",
+   "location": "Smådalarö Gård",
+   "start": "2026-12-19",
+   "end": "2026-12-21",
+   "allDay": true
+  },
+  {
+   "who": "",
    "title": "Hector padel+middag med kompisar",
    "location": "",
    "start": "2026-12-19",
@@ -27,11 +35,11 @@
   },
   {
    "who": "",
-   "title": "Smådalarö Gård",
-   "location": "Smådalarö Gård",
-   "start": "2026-12-19",
-   "end": "2026-12-21",
-   "allDay": true
+   "title": "Bokning hos Brödernas Barbershop",
+   "location": "Brödernas Barbershop",
+   "start": "2026-12-19T12:15:00.000Z",
+   "end": "2026-12-19T12:45:00.000Z",
+   "allDay": false
   },
   {
    "who": "",
